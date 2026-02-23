@@ -1,0 +1,1 @@
+C:/Users/Shayan/AppData/Local/Programs/Python/Python313/python.exe "e:/ticket management system/server.py"
